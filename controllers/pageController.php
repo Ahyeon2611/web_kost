@@ -45,10 +45,58 @@ class PageController
             'title' => 'Data Penghuni',
             'menu'  => 'penghuni'
         ],
+        'tambah_penghuni' => [
+            'file'  => 'penghuni/tambah_penghuni.php',
+            'title' => 'Tambah Penghuni',
+            'subtitle' => 'Tambahkan data penghuni baru',
+            'menu'  => 'penghuni'
+        ],
+        'edit_penghuni' => [
+            'file'     => 'penghuni/edit_penghuni.php',
+            'title'    => 'Edit Penghuni',
+            'subtitle' => 'Perbarui data penghuni',
+            'menu'     => 'penghuni'
+        ],
+        'update_penghuni' => [
+            'file'       => 'penghuni/update_penghuni.php',
+            'title'      => 'Update Penghuni',
+            'subtitle'   => 'Simpan perubahan data penghuni',
+            'menu'       => 'penghuni',
+        ],
+        'hapus_penghuni' => [
+            'file'     => 'penghuni/hapus_penghuni.php',
+            'title'    => 'Hapus Penghuni',
+            'subtitle' => 'Hapus data penghuni',
+            'menu'     => 'penghuni'
+        ],
         'tagihan' => [
             'file'  => 'tagihan/tampil_tagihan.php',
             'title' => 'Data Tagihan',
             'menu'  => 'tagihan'
+        ],
+        'tambah_tagihan' => [
+            'file'  => 'tagihan/tambah_tagihan.php',
+            'title' => 'Tambah Tagihan',
+            'subtitle' => 'Tambahkan data tagihan baru',
+            'menu'  => 'tagihan'
+        ],
+        'edit_tagihan' => [
+            'file'     => 'tagihan/edit_tagihan.php',
+            'title'    => 'Edit Tagihan',
+            'subtitle' => 'Perbarui data tagihan',
+            'menu'     => 'tagihan'
+        ],
+        'update_tagihan' => [
+            'file'       => 'tagihan/update_tagihan.php',
+            'title'      => 'Update Tagihan',
+            'subtitle'   => 'Simpan perubahan data tagihan',
+            'menu'       => 'tagihan',
+        ],
+        'hapus_tagihan' => [
+            'file'     => 'tagihan/hapus_tagihan.php',
+            'title'    => 'Hapus Tagihan',
+            'subtitle' => 'Hapus data tagihan',
+            'menu'     => 'tagihan'
         ],
         'pembayaran' => [
             'file'  => 'pembayaran/tampil_pembayaran.php',
