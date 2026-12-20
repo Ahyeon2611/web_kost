@@ -7,38 +7,38 @@
 <div class="summary-grid">
 
     <div class="summary-card">
-        <div class="card-icon green">▣</div>
+        <div class="card-icon green">🚪</div>
         <div>
-            <p>Total Produk</p>
+            <p>Total Kamar</p>
             <h2>0</h2>
-            <small>Produk terdaftar</small>
+            <small>Kelola kamar &amp; harga sewa</small>
         </div>
     </div>
 
     <div class="summary-card">
-        <div class="card-icon blue">☷</div>
+        <div class="card-icon blue">👥</div>
         <div>
-            <p>Total Menu</p>
+            <p>Penghuni Aktif</p>
             <h2>0</h2>
-            <small>Menu tersedia</small>
+            <small>Menempati kamar</small>
         </div>
     </div>
 
     <div class="summary-card">
-        <div class="card-icon orange">🛒</div>
+        <div class="card-icon orange">💰</div>
         <div>
-            <p>Pembelian Hari Ini</p>
+            <p>Pemasukan Bulan Ini</p>
             <h2>0</h2>
-            <small>Transaksi pembelian</small>
+            <small>Transaksi pembayaran</small>
         </div>
     </div>
 
     <div class="summary-card">
-        <div class="card-icon purple">▤</div>
+        <div class="card-icon purple">🧾</div>
         <div>
-            <p>Penjualan Hari Ini</p>
+            <p>Tagihan Belum Lunas</p>
             <h2>0</h2>
-            <small>Transaksi penjualan</small>
+            <small>Sisa tagihan</small>
         </div>
     </div>
 
@@ -49,15 +49,15 @@
 
     <div class="panel">
         <div class="panel-header">
-            <h3>Aktivitas Terbaru</h3>
-            <a href="index.php?page=penjualan">
+            <h3>Monitoring Pembayaran</h3>
+            <a href="index.php?page=tagihan">
                 Lihat Semua
             </a>
         </div>
 
         <div class="empty-state">
             <div class="empty-icon">▤</div>
-            <p>Belum ada aktivitas transaksi.</p>
+            <p>Belum ada aktivitas pembayaran.</p>
         </div>
     </div>
 
@@ -67,32 +67,34 @@
         </div>
 
         <div class="quick-menu">
-
-            <a href="index.php?page=produk">
-                <span>▣</span>
+            <a href="index.php?page=kamar">
+                <span>🚪</span>
                 <div>
-                    <strong>Data Produk</strong>
-                    <small>Kelola produk</small>
+                    <strong>Data Kamar</strong>
+                    <small>Kelola kamar &amp; harga sewa</small>
                 </div>
             </a>
-
-            <a href="index.php?page=pembelian">
-                <span>🛒</span>
+            <a href="index.php?page=penghuni">
+                <span>👥</span>
                 <div>
-                    <strong>Pembelian</strong>
-                    <small>Catat pembelian</small>
+                    <strong>Data Penghuni</strong>
+                    <small>Kelola penghuni kost</small>
                 </div>
             </a>
-
-            <a href="index.php?page=penjualan">
-                <span>▤</span>
+            <a href="index.php?page=tagihan">
+                <span>🧾</span>
                 <div>
-                    <strong>Penjualan</strong>
-                    <small>Catat penjualan</small>
+                    <strong>Data Tagihan</strong>
+                    <small>Cek tagihan &amp; jatuh tempo</small>
                 </div>
             </a>
-
+            <a href="index.php?page=pembayaran">
+                <span>💰</span>
+                <div>
+                    <strong>Pembayaran</strong>
+                    <small>Catat &amp; riwayat pembayaran</small>
+                </div>
+            </a>
         </div>
     </div>
-
 </div>

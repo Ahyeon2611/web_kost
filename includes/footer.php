@@ -1,6 +1,6 @@
 
     <footer>
-        &copy; <?= date('Y') ?> SIPESMA. All Rights Reserved.
+       &copy; <?= date('Y') ?> WEB KOST. All Rights Reserved.
     </footer>
 
 </section>

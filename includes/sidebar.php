@@ -8,29 +8,23 @@
 </a>
 
 <a href="index.php?page=produk"
-   class="menu-item <?= $menuAktif == 'produk' ? 'active' : '' ?>">
-    <span>▣</span> Produk
+   class="menu-item <?= $menuAktif == 'kamar' ? 'active' : '' ?>">
+    <span>🚪</span> Kamar
 </a>
 
 <a href="index.php?page=menu"
-   class="menu-item <?= $menuAktif == 'menu' ? 'active' : '' ?>">
-    <span>☷</span> Menu
+   class="menu-item <?= $menuAktif == 'penghuni' ? 'active' : '' ?>">
+    <span>👥</span> Penghuni
 </a>
 
 <a href="index.php?page=satuan"
-   class="menu-item <?= $menuAktif == 'satuan' ? 'active' : '' ?>">
-    <span>⚖</span> Satuan
+   class="menu-item <?= $menuAktif == 'tagihan' ? 'active' : '' ?>">
+    <span>🧾</span> Tagihan
 </a>
 
 <a href="index.php?page=kategori"
-    class="menu-item <?= $menuAktif == 'kategori' ? 'active' : '' ?>">
-    <span>▤</span> Kategori
+    class="menu-item <?= $menuAktif == 'pembayaran' ? 'active' : '' ?>">
+    <span>💰</span> Pembayaran
 </a>
-
-<a href="index.php?page=belibahan"
-    class="menu-item <?= $menuAktif == 'belibahan' ? 'active' : '' ?>">
-    <span>🛒</span> Beli Bahan
-</a>
-
 
 </div>

@@ -7,7 +7,7 @@
 
     <div class="topbar-title">
         <h3><?= htmlspecialchars($pageTitle) ?></h3>
-        <small><?= htmlspecialchars($pageSubtitle ?? 'Selamat datang di SIPESMA') ?></small>
+        <small><?= htmlspecialchars($pageSubtitle ?? 'Selamat datang di WEB KOST') ?></small>
     </div>
 
     <div class="user-profile">
