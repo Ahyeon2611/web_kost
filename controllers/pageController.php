@@ -103,6 +103,30 @@ class PageController
             'title' => 'Data Pembayaran',
             'menu'  => 'pembayaran'
         ],
+        'tambah_pembayaran' => [
+            'file'  => 'pembayaran/tambah_pembayaran.php',
+            'title' => 'Tambah Pembayaran',
+            'subtitle' => 'Tambahkan data pembayaran baru',
+            'menu'  => 'pembayaran'
+        ],
+        'edit_pembayaran' => [
+            'file'     => 'pembayaran/edit_pembayaran.php',
+            'title'    => 'Edit Pembayaran',
+            'subtitle' => 'Perbarui data pembayaran',
+            'menu'     => 'pembayaran'
+        ],
+        'update_pembayaran' => [
+            'file'       => 'pembayaran/update_pembayaran.php',
+            'title'      => 'Update Pembayaran',
+            'subtitle'   => 'Simpan perubahan data pembayaran',
+            'menu'       => 'pembayaran',
+        ],
+        'hapus_pembayaran' => [
+            'file'     => 'pembayaran/hapus_pembayaran.php',
+            'title'    => 'Hapus Pembayaran',
+            'subtitle' => 'Hapus data pembayaran',
+            'menu'     => 'pembayaran'
+        ],
     ];
 
     public function __construct(PDO $pdo)
@@ -119,7 +143,7 @@ class PageController
 
         $config = $this->pages[$page];
 
-        $nama_user    = $_SESSION['nama_user'] ?? 'Administrator';
+        $nama_user    = $_SESSION['nama_user'] ?? 'Fauzan Noviandri';
         $pageTitle    = $config['title'];
         $pageSubtitle = $config['subtitle'] ?? 'Sistem Manajemen Kost';
         $breadcrumb   = $config['title'];

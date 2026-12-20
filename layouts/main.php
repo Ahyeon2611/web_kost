@@ -19,7 +19,7 @@
         <div class="brand">
             <div class="brand-icon">S</div>
             <div>
-                <h2>SIPESMA</h2>
+                <h2>Web Kost</h2>
                 <small>Management System</small>
             </div>
         </div>
