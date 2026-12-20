@@ -97,11 +97,8 @@ try {
         $errors[] = stripos($e->getMessage(), 'nomor_kamar') !== false
             ? 'Nomor kamar sudah digunakan.'
             : 'ID kamar sudah digunakan oleh kamar lain.';
-    } else {
-        error_log('Gagal memperbarui data kamar: ' . $e->getMessage());
-        $errors[] = 'Data kamar gagal disimpan.';
-    }
-
+    } 
+    
     $_SESSION['edit_kamar_errors'] = $errors;
     $_SESSION['edit_kamar_form'] = $form;
     header('Location: index.php?page=edit_kamar&id_kamar=' . urlencode((string) $id_kamar_lama));

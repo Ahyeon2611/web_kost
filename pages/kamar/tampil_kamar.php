@@ -5,35 +5,16 @@ $pageTitle = 'Data Kamar';
 $pageSubtitle = 'Kelola data kamar';
 $breadcrumb = 'Data Kamar';
 
-$error_message = '';
-$data_kamar = [];
+$sql = "SELECT id_kamar,
+               nomor_kamar,
+               harga_sewa,
+               keterangan,
+               created_at
+        FROM kamar
+        ORDER BY id_kamar DESC";
 
-try {
-    $sql = "SELECT id_kamar,
-                   nomor_kamar,
-                   harga_sewa,
-                   keterangan,
-                   created_at
-            FROM kamar
-            ORDER BY id_kamar ASC";
-
-    $stmt = $pdo->query($sql);
-    $data_kamar = $stmt->fetchAll(PDO::FETCH_ASSOC);
-} catch (PDOException $e) {
-    error_log('Gagal memuat data kamar: ' . $e->getMessage());
-    $error_message = 'Data kamar gagal dimuat.';
-}
-
-$status_messages = [
-    'sukses'          => 'Data kamar berhasil disimpan.',
-    'gagal'           => 'Data kamar gagal disimpan.',
-    'hapus_sukses'    => 'Data kamar berhasil dihapus.',
-    'tidak_ditemukan' => 'Data kamar tidak ditemukan.',
-    'gagal_hapus'     => 'Data kamar gagal dihapus.',
-];
-$status = (string) ($_GET['status'] ?? '');
-$status_message = $status_messages[$status] ?? '';
-$is_error_status = in_array($status, ['gagal', 'gagal_hapus', 'tidak_ditemukan'], true);
+$stmt = $pdo->query($sql);
+$data_kamar = $stmt->fetchAll(PDO::FETCH_ASSOC);
 ?>
 
 <div class="page-container">
@@ -50,22 +31,10 @@ $is_error_status = in_array($status, ['gagal', 'gagal_hapus', 'tidak_ditemukan']
     </div>
 
     <div class="table-container">
-
-        <?php if ($error_message !== ''): ?>
-            <div style="padding:12px 15px;border-radius:8px;margin-bottom:16px;background:#ffe8e8;color:#d64545;">
-                <?= htmlspecialchars($error_message, ENT_QUOTES, 'UTF-8') ?>
-            </div>
-        <?php endif; ?>
-
-        <?php if ($status_message !== ''): ?>
-            <div style="padding:12px 15px;border-radius:8px;margin-bottom:16px;<?= $is_error_status ? 'background:#ffe8e8;color:#d64545;' : 'background:#e0f5ed;color:#167d62;' ?>">
-                <?= htmlspecialchars($status_message, ENT_QUOTES, 'UTF-8') ?>
-            </div>
-        <?php endif; ?>
-
         <table class="table">
             <thead>
                 <tr>
+                    <th>No.</th>
                     <th>ID Kamar</th>
                     <th>Nomor Kamar</th>
                     <th>Harga Sewa</th>
@@ -83,7 +52,7 @@ $is_error_status = in_array($status, ['gagal', 'gagal_hapus', 'tidak_ditemukan']
                     <?php foreach ($data_kamar as $row): ?>
                         <?php $id_kamar = (string) $row['id_kamar']; ?>
                         <tr>
-                            
+                            <td><?= $no++ ?></td>
                             <td><?= htmlspecialchars($id_kamar, ENT_QUOTES, 'UTF-8') ?></td>
                             <td><strong><?= htmlspecialchars((string) $row['nomor_kamar'], ENT_QUOTES, 'UTF-8') ?></strong></td>
                             <td>Rp <?= number_format((float) $row['harga_sewa'], 0, ',', '.') ?></td>
