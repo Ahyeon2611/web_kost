@@ -7,22 +7,22 @@
     <span>▦</span> Dashboard
 </a>
 
-<a href="index.php?page=produk"
+<a href="index.php?page=kamar"
    class="menu-item <?= $menuAktif == 'kamar' ? 'active' : '' ?>">
     <span>🚪</span> Kamar
 </a>
 
-<a href="index.php?page=menu"
+<a href="index.php?page=penghuni"
    class="menu-item <?= $menuAktif == 'penghuni' ? 'active' : '' ?>">
     <span>👥</span> Penghuni
 </a>
 
-<a href="index.php?page=satuan"
+<a href="index.php?page=tagihan"
    class="menu-item <?= $menuAktif == 'tagihan' ? 'active' : '' ?>">
     <span>🧾</span> Tagihan
 </a>
 
-<a href="index.php?page=kategori"
+<a href="index.php?page=pembayaran"
     class="menu-item <?= $menuAktif == 'pembayaran' ? 'active' : '' ?>">
     <span>💰</span> Pembayaran
 </a>

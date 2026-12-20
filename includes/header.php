@@ -1,3 +1,6 @@
+<?php
+$nama_user = (string) ($nama_user ?? 'Administrator');
+?>
 
 <header class="topbar">
 

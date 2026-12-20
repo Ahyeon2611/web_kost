@@ -7,13 +7,13 @@ if (session_status() === PHP_SESSION_NONE) {
 }
 
 // Informasi pengguna
-$nama_user = $_SESSION['nama_user'] ?? 'Administrator';
+$nama_user = (string) ($_SESSION['nama_user'] ?? 'Administrator');
 
 // Konfigurasi aplikasi
-$nama_aplikasi = 'SIPESMA';
+$nama_aplikasi = 'WEB KOST';
 
 // Default halaman
 $menuAktif = 'dashboard';
 $pageTitle = 'Dashboard';
-$pageSubtitle = 'Selamat datang di SIPESMA';
+$pageSubtitle = 'Selamat datang di WEB KOST';
 $breadcrumb = 'Dashboard';
