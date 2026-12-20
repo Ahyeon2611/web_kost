@@ -15,6 +15,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     $nomor_kamar = trim($_POST["nomor_kamar"] ?? "");
     $harga_sewa = trim($_POST["harga_sewa"] ?? "");
     $keterangan = trim($_POST["keterangan"] ?? "");
+    $created_at = trim($_POST["created_at"] ?? "");
 
     // Validasi
     if ($id_kamar === "") {
@@ -47,13 +48,14 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     // Simpan data
     if (empty($errors)) {
 
-        $sql = "INSERT INTO kamar (nomor_kamar, harga_sewa, keterangan, created_at)
-                VALUES (:nomor_kamar, :harga_sewa, :keterangan, :created_at)";
+        $sql = 'INSERT INTO kamar (id_kamar, nomor_kamar, harga_sewa, keterangan, created_at)
+                VALUES (:id_kamar, :nomor_kamar, :harga_sewa, :keterangan, :created_at)';
 
         try {
             $stmt = $pdo->prepare($sql);
 
             $stmt->execute([
+                'id_kamar'    => $id_kamar,
                 'nomor_kamar' => $nomor_kamar,
                 'harga_sewa'  => $harga_sewa,
                 'keterangan'  => $keterangan !== '' ? $keterangan : null,
