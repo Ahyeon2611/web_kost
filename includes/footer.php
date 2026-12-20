@@ -15,6 +15,3 @@ function toggleSidebar() {
         .classList.toggle('show');
 }
 </script>
-
-</body>
-</html>

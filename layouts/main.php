@@ -14,7 +14,7 @@
 
 <div class="app-container">
 
-    <aside class="sidebar">
+    <aside class="sidebar" id="sidebar">
 
         <div class="brand">
             <div class="brand-icon">S</div>
