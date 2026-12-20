@@ -17,7 +17,7 @@ try {
             PDO::ATTR_EMULATE_PREPARES   => false,
         ]
     );
-    echo "Koneksi database berhasil!";
+   
 } catch (PDOException $e) {
     error_log('WebProfile database connection: ' . $e->getMessage());
     http_response_code(500);
